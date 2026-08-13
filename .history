@@ -13,3 +13,8 @@ git remote add origin https://github.com/fastlat2025/visiflora-advertorial.git
 git push -u origin main
 git config --global user.name "fastlat2025"
 git config --global user.email "fastlat2025@gmail.com"
+git add .
+git commit -m "VisiFlora landing with pixel-ponte"
+git branch -M main
+git remote add origin https://github.com/fastlat2025/visiflora-advertorial.git
+git commit -m "VisiFlora landing with pixel-ponte"
