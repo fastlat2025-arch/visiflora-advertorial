@@ -1,0 +1,65 @@
+[
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "react-env"
+    },
+    "head": "ba339945ffe19cddefc708b762c8e48d2872a82f"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "app-types/vite-react"
+    },
+    "head": "1fe46c1398f400ab1eb45dc8c3b415d1101f7711"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "webpack/refresh-overlay"
+    },
+    "head": "416943db012afa12df58cac8a87c78ededfebc7b"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "generators/react-starters"
+    },
+    "head": "39c1205de6a4f66b4dad15e91026d89118cdfb3e"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "generators/react-templates"
+    },
+    "head": "4ddd5015a0a7caa376419a86751ce35b930aeb8e"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "live-controls"
+    },
+    "head": "bf1bedcc330ff3c909be667f19d90d3283be5914"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "eslint/eslint-config-bit-react"
+    },
+    "head": "92ba92fbd802f55f1dbfd8699e294a74e55e7553"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "preview/react-docs-app"
+    },
+    "head": "794962a048607c5a4ccfd40b7e76b019d16808e4"
+  },
+  {
+    "id": {
+      "scope": "bitdev.react",
+      "name": "preview/react-docs-template"
+    },
+    "head": "356657bc3853b7cb4864fc1137e2fdcf0815149a"
+  }
+]

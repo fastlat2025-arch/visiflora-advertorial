@@ -1,0 +1,1 @@
+[{"name":"","description":"Minimal terms-of-use notice for the advertorial. Clarifies the page's\nnature as a paid advertisement and its affiliate/commission relationship.","args":[],"returns":{"description":"The terms of use page.","type":null},"access":"public","examples":[],"render":"","properties":[],"static":false,"filePath":"terms-page.tsx"}]

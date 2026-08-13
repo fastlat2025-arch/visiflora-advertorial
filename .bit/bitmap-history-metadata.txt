@@ -1,0 +1,4 @@
+2026-8-13-17-42-27 create (1 components)
+2026-8-13-18-27-47 tag (message: Initial VisiFlora advertorial page with tracked hoplinks, Meta Pixel, and legal pages)
+2026-8-13-18-27-59 export
+2026-8-13-21-15-53 snap (message: fix: swap to pixel-ponte 916331848188714)

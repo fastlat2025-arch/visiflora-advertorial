@@ -1,0 +1,52 @@
+---
+title: VisiFlora Advertorial
+description: 'Editorial-style landing page for paid social traffic, routing readers to the VisiFlora offer through tracked ClickBank hoplinks.'
+labels: ['app', 'react', 'advertorial', 'landing-page', 'affiliate']
+---
+
+An advertorial (pre-sell) page written for cold Facebook traffic in the US 50+ segment. It opens
+with an editorial angle — the gut–eye axis — and hands off to the VisiFlora VSL through tracked
+affiliate CTAs. Styling matches the VisiFlora sales page so the click-through feels continuous.
+
+## What is on the page
+
+- Paid-advertisement disclosure bar above the fold and a full FTC/FDA compliance footer
+- Editorial article with hero image, gut–eye illustration and three habit cards
+- Two CTA placements (`mid-article` and `footer`), each measured separately
+- Meta Pixel: `PageView` on load, `ViewContent` on mount, `Lead` on every CTA click
+
+## Run it
+
+```bash
+bit run visiflora-advertorial
+```
+
+## Point it at a campaign
+
+All affiliate and tracking settings live in `advertorial-config.ts`, so a new campaign is a config
+change rather than a layout change:
+
+```ts
+export const HOPLINK_BASE = 'https://YOURID.hop.clickbank.net/';
+export const TRACKING_PARAMS = {
+  traffic_source: 'facebook',
+  traffic_type: 'paid',
+  campaign: 'visiflora_us55_v2',
+};
+```
+
+## Add a CTA anywhere in the copy
+
+```tsx
+import { CtaButton } from './cta-button.js';
+
+<CtaButton placement="above-fold">▶ Watch the Presentation</CtaButton>;
+```
+
+The `placement` value is appended to the hoplink and sent with the pixel `Lead` event, so you can
+see which position on the page actually drives clicks.
+
+## Before going live
+
+Replace `YOUR_PIXEL_ID` in `index.html` with your Meta Pixel ID, and set the contact address in
+`advertorial-config.ts`.

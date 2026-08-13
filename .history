@@ -1,0 +1,15 @@
+oi
+bit snap -m "fix: swap to pixel-ponte 916331848188714" && bit export
+npm run build
+mkdir netlify-deploy
+cp advertorial/visiflora-advertorial/index.html netlify-deploy/
+cp -r advertorial/visiflora-advertorial/assets netlify-deploy/
+bit build
+git init
+git add .
+git commit -m "VisiFlora landing with pixel-ponte"
+git branch -M main
+git remote add origin https://github.com/fastlat2025/visiflora-advertorial.git
+git push -u origin main
+git config --global user.name "fastlat2025"
+git config --global user.email "fastlat2025@gmail.com"

@@ -1,0 +1,1 @@
+[{"name":"","description":"Compliance footer with the FDA disclaimer, advertorial and FTC disclosures,\npolicy links and contact details required for paid traffic campaigns.","args":[],"returns":{"description":"The legal footer section.","type":null},"access":"public","examples":[],"render":"","properties":[],"static":false,"filePath":"legal-footer.tsx"}]

@@ -1,0 +1,1 @@
+[{"name":"","description":"Root of the VisiFlora advertorial app. Serves the advertorial at every path\nso paid-traffic links with arbitrary suffixes still land on the page.","args":[],"returns":{"description":"The app routes.","type":null},"access":"public","examples":[],"render":"","properties":[],"static":false,"filePath":"visiflora-advertorial.tsx"}]

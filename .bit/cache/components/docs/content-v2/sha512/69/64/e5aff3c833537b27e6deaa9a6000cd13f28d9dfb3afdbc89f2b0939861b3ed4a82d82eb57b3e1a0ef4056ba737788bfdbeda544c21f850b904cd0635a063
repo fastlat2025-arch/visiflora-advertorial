@@ -1,0 +1,1 @@
+[{"name":"","description":"Renders the three wellness habits featured in the article as an\nimage-and-text list that collapses gracefully on small screens.","args":[],"returns":{"description":"The habits list section.","type":null},"access":"public","examples":[],"render":"","properties":[],"static":false,"filePath":"habits-list.tsx"}]

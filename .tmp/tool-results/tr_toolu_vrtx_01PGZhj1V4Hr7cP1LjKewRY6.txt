@@ -1,0 +1,111 @@
+stdout:
+- running command "create"...
+- importing 1 components to get the env bitdev.react/react-env
+- successfully imported 1 components to get the env bitdev.react/react-env
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+  installing dependencies in workspace using pnpm (teambit.dependencies/pnpm)
+- loading 1 component(s)
+- linking components
+✔ linking components (completed in 2ms)
+- loading 1 component(s)
+- loading 1 component(s)
+- deduping dependencies for installation
+✔ deduping dependencies for installation
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- deduping dependencies for installation
+✔ deduping dependencies for installation
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- running pre install subscribers
+✔ running pre install subscribers
+- running package installation using pnpm
+Progress: resolved 1, reused 0, downloaded 0, added 0
+[19C[1A3[20D[1B[1AProgress: resolved 10, reused 0, downloaded 3, added 0
+[1AProgress: resolved 22, reused 2, downloaded 13, added 0
+[19C[1A31, reused 3, downloaded 24[46D[1B[19C[1A52, reused 9, downloaded 36[46D[1B[1AProgress: resolved 75, reused 12, downloaded 49, added 0
+[1AProgress: resolved 120, reused 29, downloaded 81, added 0
+[20C[1A82, reused 62, downloaded 87[48D[1B[1AProgress: resolved 221, reused 77, downloaded 101, added 0
+[1AProgress: resolved 260, reused 102, downloaded 106, added 0
+[19C[1A309, reused 135, downloaded 114[50D[1B[20C[1A54, reused 158, downloaded 138[50D[1B[19C[1A421, reused 202, downloaded 142[50D[1B[20C[1A74, reused 241, downloaded 148[50D[1B[19C[1A514, reused 257, downloaded 169[50D[1B[20C[1A67, reused 302, downloaded 177[50D[1B[19C[1A637, reused 342, downloaded 192[50D[1B[20C[1A86, reused 370, downloaded 200[50D[1B[19C[1A769, reused 449, downloaded 206[50D[1B[19C[1A830, reused 501, downloaded 213[50D[1B[19C[1A909, reused 571, downloaded 222[50D[1B[20C[1A82, reused 639, downloaded 226[50D[1B[1AProgress: resolved 1080, reused 735, downloaded 229, added 0
+[20C[1A118, reused 771, downloaded 244[51D[1B[21C[1A25, reused 777, downloaded 246[51D[1B[22C[1A8, reused 780[35D[1B[21C[1A45, reused 797[35D[1B[22C[1A6, reused 798[35D[1B[21C[1A50, reused 802[35D[1B[21C[1A68, reused 809[35D[1B[20C[1A204, reused 827, downloaded 251[51D[1B[1A WARN  6 deprecated subdependencies found: glob@10.5.0, glob@7.2.3, inflight@1.0.6, rimraf@3.0.2, uuid@10.0.0, whatwg-encoding@3.1.1
+Progress: resolved 1204, reused 827, downloaded 251, added 0
+[1AAlready up to date[0K
+Progress: resolved 1204, reused 827, downloaded 251, added 0
+[59C[1A1[60D[1B[1AProgress: resolved 1204, reused 827, downloaded 251, added 42
+[59C[1A91[61D[1B[1AProgress: resolved 1204, reused 827, downloaded 251, added 105
+[61C[1A8[62D[1B[60C[1A14[62D[1B[61C[1A8[62D[1B[60C[1A29[62D[1B[60C[1A35[62D[1B[60C[1A41[62D[1B[61C[1A9[62D[1B[60C[1A54[62D[1B[60C[1A66[62D[1B[60C[1A73[62D[1B[61C[1A6[62D[1B[60C[1A84[62D[1B[61C[1A6[62D[1B[61C[1A8[62D[1B[60C[1A93[62D[1B[61C[1A4[62D[1B[59C[1A203[62D[1B[60C[1A10[62D[1B[60C[1A27[62D[1B[60C[1A45[62D[1B[60C[1A53[62D[1B[60C[1A64[62D[1B[60C[1A73[62D[1B[60C[1A96[62D[1B[59C[1A317[62D[1B[60C[1A3[61D[1B[60C[1A64[62D[1B[60C[1A90[62D[1B[59C[1A413[62D[1B[61C[1A9[62D[1B[60C[1A32[62D[1B[60C[1A45[62D[1B[60C[1A66[62D[1B[60C[1A81[62D[1B[60C[1A96[62D[1B[59C[1A515[62D[1B[60C[1A29[62D[1B[60C[1A34[62D[1B[60C[1A51[62D[1B[60C[1A65[62D[1B[60C[1A76[62D[1B[60C[1A85[62D[1B[59C[1A606[62D[1B[60C[1A17[62D[1B[60C[1A33[62D[1B[61C[1A5[62D[1B[60C[1A48[62D[1B[60C[1A50[62D[1B[60C[1A62[62D[1B[60C[1A74[62D[1B[60C[1A98[62D[1B[59C[1A716[62D[1B[60C[1A3[61D[1B[60C[1A57[62D[1B[60C[1A70[62D[1B[61C[1A3[62D[1B[61C[1A4[62D[1B[61C[1A6[62D[1B[60C[1A8[61D[1B[60C[1A95[62D[1B[59C[1A808[62D[1B[60C[1A35[62D[1B[60C[1A66[62D[1B[60C[1A70[62D[1B[61C[1A6[62D[1B[60C[1A82[62D[1B[59C[1A900[62D[1B[60C[1A19[62D[1B[60C[1A24[62D[1B[60C[1A70[62D[1B[60C[1A93[62D[1B[1AProgress: resolved 1204, reused 827, downloaded 251, added 1004
+[61C[1A13[63D[1B[61C[1A29[63D[1B[61C[1A44[63D[1B[61C[1A57[63D[1B[61C[1A62[63D[1B[62C[1A6[63D[1B[61C[1A73[63D[1B[1AProgress: resolved 1204, reused 827, downloaded 251, added 1074, done
+node_modules/.pnpm/@parcel+watcher@2.6.0/node_modules/@parcel/watcher: Running install script...
+[1Anode_modules/.pnpm/@parcel+watcher@2.6.0/node_modules/@parcel/watcher: Running install script, done in 42ms
+
+dependencies:
++ @apollo/client 4.2.11
++ @babel/core 7.29.0 (8.0.1 is available)
++ @bitdev/react.app-types.vite-react 3.0.15
++ @mdx-js/mdx 3.1.1
++ @mdx-js/react 3.1.1
++ @rspack/core 2.1.10
++ @rspack/dev-server 2.2.0
++ @rspack/plugin-react-refresh 2.0.2
++ @teambit/mdx.ui.mdx-scope-context 1.1.1
++ @testing-library/dom 10.4.1
++ @testing-library/jest-dom 6.9.1 (7.0.1 is available)
++ @types/find-root 1.1.4
++ @types/node 22.13.14 (26.2.0 is available)
++ @types/react 19.2.14 (19.2.18 is available)
++ @types/react-dom 19.2.3 (19.2.4 is available)
++ @vitejs/plugin-react 5.2.0 (6.0.5 is available)
++ @vitest/coverage-istanbul 4.1.10
++ browserslist 4.28.1 (4.28.8 is available)
++ graphql 16.14.2 (17.0.2 is available)
++ jsdom 29.1.1 (30.0.1 is available)
++ oxlint 1.55.0 (1.78.0 is available)
++ oxlint-tsgolint 0.17.0 (7.0.2001 is available)
++ react 19.2.4 (19.2.8 is available)
++ react-dom 19.2.4 (19.2.8 is available)
++ react-router 7.18.2 (8.3.0 is available)
++ react-router-dom 7.18.2
++ sass 1.98.0 (1.102.0 is available)
++ sass-loader 16.0.8 (17.0.0 is available)
++ vite 8.2.1
++ vitest 4.1.10
+
+devDependencies:
++ @bitdev/react.react-env 6.0.28
+✔ done running package installation using pnpm (completed in 25s)
+- running post install subscribers
+✔ running post install subscribers
+- loading 1 component(s)
+- loading 1 component(s)
+- compiling components
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+✔ compiling components (completed in 254ms)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+- loading 1 component(s)
+✔ 1 component(s) were created
+
+   › visiflora.advertorial/visiflora-advertorial
+      location: advertorial/visiflora-advertorial
+      env:      bitdev.react/react-env@6.0.28 (set by template)
+      package:  @visiflora/advertorial.visiflora-advertorial
+
+env configuration is according to workspace variants, template config or --env flag.

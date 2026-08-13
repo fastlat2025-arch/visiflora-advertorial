@@ -1,0 +1,70 @@
+2026-08-13T17:42:06.001Z 286 status --json, started
+2026-08-13T17:42:06.030Z 286 status --json, succeeded
+2026-08-13T17:42:15.545Z 342 start -p 3000 --use-source, started
+2026-08-13T17:42:21.764Z 435 templates, started
+2026-08-13T17:42:21.859Z 435 templates, succeeded
+2026-08-13T17:42:25.076Z 469 create react-app visiflora-advertorial --scope visiflora.advertorial, started
+2026-08-13T17:42:28.220Z 504 mini-status --json, started
+2026-08-13T17:42:28.279Z 504 mini-status --json, succeeded
+2026-08-13T17:42:28.288Z 505 ls --json, started
+2026-08-13T17:42:28.353Z 505 ls --json, succeeded
+2026-08-13T17:42:55.116Z 469 create react-app visiflora-advertorial --scope visiflora.advertorial, succeeded
+2026-08-13T17:49:34.011Z 1704 run visiflora-advertorial -p 3001, started
+2026-08-13T17:49:52.519Z 2084 validate, started
+2026-08-13T17:50:03.383Z 2084 validate, failed
+2026-08-13T17:50:07.724Z 2284 install @testing-library/react, started
+2026-08-13T17:50:09.485Z 2326 mini-status --json, started
+2026-08-13T17:50:09.542Z 2307 ls --json, started
+2026-08-13T17:50:09.553Z 2326 mini-status --json, succeeded
+2026-08-13T17:50:10.032Z 2307 ls --json, succeeded
+2026-08-13T17:50:17.138Z 2284 install @testing-library/react, succeeded
+2026-08-13T17:50:41.570Z 2605 validate, started
+2026-08-13T17:50:52.957Z 2605 validate, succeeded
+2026-08-13T17:51:26.178Z 2872 get-deps visiflora.advertorial/visiflora-advertorial --json -c, started
+2026-08-13T17:51:26.948Z 2905 status --json, started
+2026-08-13T17:51:28.990Z 2872 get-deps visiflora.advertorial/visiflora-advertorial --json -c, succeeded
+2026-08-13T17:51:29.932Z 2905 status --json, succeeded
+2026-08-13T17:55:08.512Z 3133 get-deps visiflora.advertorial/visiflora-advertorial --json -c, started
+2026-08-13T17:55:11.183Z 3133 get-deps visiflora.advertorial/visiflora-advertorial --json -c, succeeded
+2026-08-13T18:07:48.051Z 3528 validate, started
+2026-08-13T18:07:59.761Z 3528 validate, succeeded
+2026-08-13T18:08:21.973Z 3849 validate, started
+2026-08-13T18:08:32.547Z 3849 validate, succeeded
+2026-08-13T18:20:25.908Z 4136 validate, started
+2026-08-13T18:20:37.275Z 4136 validate, succeeded
+2026-08-13T18:25:02.505Z 4462 status, started
+2026-08-13T18:25:05.345Z 4462 status, succeeded
+2026-08-13T18:25:10.281Z 4541 validate, started
+2026-08-13T18:25:20.918Z 4541 validate, succeeded
+2026-08-13T18:27:43.022Z 4772 tag -m Initial VisiFlora advertorial page with tracked hoplinks, Meta Pixel, and legal pages, started
+2026-08-13T18:27:47.362Z 4772 tag -m Initial VisiFlora advertorial page with tracked hoplinks, Meta Pixel, and legal pages, succeeded
+2026-08-13T18:27:48.428Z 4883 mini-status --json, started
+2026-08-13T18:27:48.456Z 4864 ls --json, started
+2026-08-13T18:27:48.527Z 4883 mini-status --json, succeeded
+2026-08-13T18:27:48.927Z 4864 ls --json, succeeded
+2026-08-13T18:27:50.931Z 4977 status --json, started
+2026-08-13T18:27:54.363Z 4977 status --json, succeeded
+2026-08-13T18:27:55.359Z 5056 export, started
+2026-08-13T18:27:59.940Z 5056 export, succeeded
+2026-08-13T18:28:01.003Z 5142 mini-status --json, started
+2026-08-13T18:28:01.055Z 5143 ls --json, started
+2026-08-13T18:28:01.098Z 5142 mini-status --json, succeeded
+2026-08-13T18:28:01.479Z 5143 ls --json, succeeded
+2026-08-13T18:28:02.786Z 5201 ripple log, started
+2026-08-13T18:28:03.042Z 5201 ripple log, succeeded
+2026-08-13T18:28:35.881Z 5275 ripple log, started
+2026-08-13T18:28:36.109Z 5275 ripple log, succeeded
+2026-08-13T19:38:52.234Z 5439 ls --json, started
+2026-08-13T19:38:52.548Z 5439 ls --json, succeeded
+2026-08-13T19:38:54.484Z 5473 mini-status --json, started
+2026-08-13T19:38:54.573Z 5473 mini-status --json, succeeded
+2026-08-13T20:51:29.110Z 186 install --skip-unavailable, started
+2026-08-13T20:51:59.372Z 186 install --skip-unavailable, succeeded
+2026-08-13T20:52:20.997Z 532 server --compile, started
+2026-08-13T21:05:59.348Z 1010 server --compile, started
+2026-08-13T21:15:48.618Z 1393 snap -m fix: swap to pixel-ponte 916331848188714, started
+2026-08-13T21:15:53.168Z 1393 snap -m fix: swap to pixel-ponte 916331848188714, succeeded
+2026-08-13T21:15:53.980Z 1486 export, started
+2026-08-13T21:15:59.375Z 1486 export, succeeded
+2026-08-13T22:11:24.779Z 1678 build, started
+2026-08-13T22:11:27.616Z 1678 build, succeeded
